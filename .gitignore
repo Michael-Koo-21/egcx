@@ -1,0 +1,29 @@
+# Data and artifacts
+/data/
+/experiments/
+/models/
+/results/
+/reports/
+/.wandb/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+.env
+
+# Notebooks
+*.ipynb_checkpoints/
+
+# Node
+web/react-frontend/node_modules/
+
+# OS
+.DS_Store
+
+# CI samples (keep small files only)
+!data/sample/**
+!features/12sl_features_sample.parquet
